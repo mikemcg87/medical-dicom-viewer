@@ -1,16 +1,16 @@
 # Medical DICOM Viewer
 
-A professional DICOM (Digital Imaging and Communications in Medicine) viewer designed for legal and medical professionals to review medical imaging studies.
+A full-stack demo for browsing DICOM studies. The [FastAPI backend](backend/main.py) uses pydicom to read study and series metadata. The [React viewer](frontend/src/components/Viewer.jsx) uses Cornerstone.js to display a stack of images one slice at a time.
 
-## Features
+## What works
 
-- 📁 **DICOM File Upload** - Support for single and batch DICOM file uploads
-- 🖼️ **Advanced Viewer** - Powered by Cornerstone.js for high-performance medical image rendering
-- 🎚️ **Window/Level Adjustment** - Customize image contrast and brightness
-- 🔄 **Series Navigation** - Browse through multi-image series seamlessly
-- 📐 **Multi-Planar Reconstruction (MPR)** - View axial, sagittal, and coronal planes
-- ⚡ **Fast Performance** - Optimized for large medical imaging datasets
-- 🎯 **Professional UI** - Clean, intuitive interface for expert witness workflows
+- Upload one or more DICOM files and choose a series to view.
+- Move between slices with the mouse wheel or the previous and next controls.
+- Adjust window width and level, pan and zoom.
+
+[Multi-planar reconstruction](MPR_ROADMAP.md) is planned. The current viewer displays images in the acquired plane.
+
+Use synthetic or anonymised demonstration files. This is a portfolio project for exploring imaging workflows.
 
 ## Tech Stack
 
@@ -60,19 +60,8 @@ The frontend will run on `http://localhost:5173`
 2. Open your browser to `http://localhost:5173`
 3. Upload DICOM files using the upload interface
 4. Use the viewer controls to adjust window/level, zoom, and pan
-5. Navigate through series using keyboard arrows or navigation controls
-
-## Use Cases
-
-- **Expert Witness Review** - Analyze medical imaging for legal proceedings
-- **Medical Consultations** - Review imaging studies remotely
-- **Educational Purposes** - Teaching and training with medical images
-- **Research** - Analysis of medical imaging datasets
+5. Use the mouse wheel or the Prev and Next buttons to move through the stack.
 
 ## License
 
 MIT License
-
-## Author
-
-Built for portfolio demonstration of full-stack development capabilities with medical imaging technologies.
